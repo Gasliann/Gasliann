@@ -24,3 +24,4 @@ Desarrollador de software con experiencia en aprendizaje automático, sistemas e
 
 ### 📫 Contacto
 - 📧 josegasparcastrorocha9@gmail.com
+- 📧 gasparcast@icloud.com
